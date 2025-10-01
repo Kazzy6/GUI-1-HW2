@@ -1,0 +1,106 @@
+header, hgroup, nav, footer, figure, figcaption, aside, section, article {
+	display: block;
+}
+body {
+	background-image: url("ptrbackground.jpg");
+	background-color: #00569f;
+	color: #666666;
+	font-family: Arial, Helvetica, sans-serif;
+}
+#wrapper {
+	width: 80%;
+	min-width: 600px;
+	margin: 0 auto;
+	background-color: white;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 15);
+	display: grid;
+	grid-template-columns: 200px 1fr;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: 
+		"header header"
+		"nav content"
+		"nav footer";
+}
+nav {
+	grid-area: nav;
+	background-color: #3399CC;
+}
+nav a{
+	text-decoration: none;
+	color: #000033;
+	font-weight: bold;
+}
+nav ul {
+	list-style: none;
+	font-size: 1.2em;
+}
+
+nav a:visited {
+	color: #344873;
+}
+nav a:hover {
+	color: #FFFFFF;
+}
+header {
+	grid-area: header;
+}
+h1 {
+	
+	background-image: url(sunset.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center center;
+	padding: 20px 20px;
+	margin: 0;
+	
+	color: white;
+}
+h2 {
+	color: #3399CC;
+}
+h1,
+h2 {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 35px;
+	font-weight: bold;
+}
+#contact {
+	font-size: 90%;
+}
+dt {
+	color: #000033;
+}
+footer {
+	grid-area: footer;
+	text-align: left;
+	font-style: italic;
+	font-family: Georgia, "Times New Roman", serif;
+	padding: 20px;
+}
+#content {
+	grid-area: content;
+	padding: 50px;
+	font-size: 25px;
+}
+#content ul {
+	list-style: url(marker.gif);
+	list-style-position: inside;
+
+}
+#content li {
+	margin-top: 5px;
+	padding: 0; 
+}
+#content img {
+	width: 50%;
+	height: 50%;
+	min-height: fit-content;
+	min-width: fit-content;
+	float:left;
+	margin-right: 3%;
+}
+
+.resort {
+	color: #3399CC;
+	font-weight: bold;
+}
